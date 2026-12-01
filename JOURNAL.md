@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2026-11-30
+
+<pre>🇨🇿 PASSPORT PINGS — #14
+Ahoj!
+
+Language: Czech
+Meaning: Hello
+Usage: A greeting; formality depends on the language and situation.
+Featured destination: Prague (PRG)
+Featured country: CZ</pre>
+
 ## 2026-11-27
 
 <pre>🇵🇱 PASSPORT PINGS — #13

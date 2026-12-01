@@ -182,6 +182,20 @@
         "airport_code": "WAW"
       },
       "message": "🇵🇱 PASSPORT PINGS — #13\nCześć!\n\nLanguage: Polish\nMeaning: Hi / bye\nUsage: An informal greeting or farewell.\nFeatured destination: Warsaw (WAW)\nFeatured country: PL"
+    },
+    {
+      "date": "2026-11-30",
+      "turn": 13,
+      "entry": {
+        "greeting": "Ahoj",
+        "language": "Czech",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "CZ",
+        "city": "Prague",
+        "airport_code": "PRG"
+      },
+      "message": "🇨🇿 PASSPORT PINGS — #14\nAhoj!\n\nLanguage: Czech\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Prague (PRG)\nFeatured country: CZ"
     }
   ]
 }
