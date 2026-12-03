@@ -196,6 +196,20 @@
         "airport_code": "PRG"
       },
       "message": "🇨🇿 PASSPORT PINGS — #14\nAhoj!\n\nLanguage: Czech\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Prague (PRG)\nFeatured country: CZ"
+    },
+    {
+      "date": "2026-12-03",
+      "turn": 14,
+      "entry": {
+        "greeting": "Ahoj",
+        "language": "Slovak",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "SK",
+        "city": "Bratislava",
+        "airport_code": "BTS"
+      },
+      "message": "🇸🇰 PASSPORT PINGS — #15\nAhoj!\n\nLanguage: Slovak\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Bratislava (BTS)\nFeatured country: SK"
     }
   ]
 }
