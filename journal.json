@@ -210,6 +210,20 @@
         "airport_code": "BTS"
       },
       "message": "🇸🇰 PASSPORT PINGS — #15\nAhoj!\n\nLanguage: Slovak\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Bratislava (BTS)\nFeatured country: SK"
+    },
+    {
+      "date": "2026-12-04",
+      "turn": 15,
+      "entry": {
+        "greeting": "Živjo",
+        "language": "Slovenian",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "SI",
+        "city": "Ljubljana",
+        "airport_code": "LJU"
+      },
+      "message": "🇸🇮 PASSPORT PINGS — #16\nŽivjo!\n\nLanguage: Slovenian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Ljubljana (LJU)\nFeatured country: SI"
     }
   ]
 }
