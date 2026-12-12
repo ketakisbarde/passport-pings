@@ -252,6 +252,20 @@
         "airport_code": "BEG"
       },
       "message": "🇷🇸 PASSPORT PINGS — #18\nZdravo!\n\nLanguage: Serbian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Belgrade (BEG)\nFeatured country: RS"
+    },
+    {
+      "date": "2026-12-12",
+      "turn": 18,
+      "entry": {
+        "greeting": "Përshëndetje",
+        "language": "Albanian",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "AL",
+        "city": "Tirana",
+        "airport_code": "TIA"
+      },
+      "message": "🇦🇱 PASSPORT PINGS — #19\nPërshëndetje!\n\nLanguage: Albanian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Tirana (TIA)\nFeatured country: AL"
     }
   ]
 }
