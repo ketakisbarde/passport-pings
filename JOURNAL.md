@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2026-12-15
+
+<pre>🇷🇴 PASSPORT PINGS — #20
+Salut!
+
+Language: Romanian
+Meaning: Hello
+Usage: A greeting; formality depends on the language and situation.
+Featured destination: Bucharest (OTP)
+Featured country: RO</pre>
+
 ## 2026-12-12
 
 <pre>🇦🇱 PASSPORT PINGS — #19

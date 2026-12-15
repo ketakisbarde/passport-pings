@@ -266,6 +266,20 @@
         "airport_code": "TIA"
       },
       "message": "🇦🇱 PASSPORT PINGS — #19\nPërshëndetje!\n\nLanguage: Albanian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Tirana (TIA)\nFeatured country: AL"
+    },
+    {
+      "date": "2026-12-15",
+      "turn": 19,
+      "entry": {
+        "greeting": "Salut",
+        "language": "Romanian",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "RO",
+        "city": "Bucharest",
+        "airport_code": "OTP"
+      },
+      "message": "🇷🇴 PASSPORT PINGS — #20\nSalut!\n\nLanguage: Romanian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Bucharest (OTP)\nFeatured country: RO"
     }
   ]
 }
