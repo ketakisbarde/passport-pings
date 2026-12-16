@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2026-12-16
+
+<pre>🇭🇺 PASSPORT PINGS — #21
+Szia!
+
+Language: Hungarian
+Meaning: Hi / bye
+Usage: Informal, addressed to one person.
+Featured destination: Budapest (BUD)
+Featured country: HU</pre>
+
 ## 2026-12-15
 
 <pre>🇷🇴 PASSPORT PINGS — #20

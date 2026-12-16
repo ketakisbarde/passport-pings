@@ -280,6 +280,20 @@
         "airport_code": "OTP"
       },
       "message": "🇷🇴 PASSPORT PINGS — #20\nSalut!\n\nLanguage: Romanian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Bucharest (OTP)\nFeatured country: RO"
+    },
+    {
+      "date": "2026-12-16",
+      "turn": 20,
+      "entry": {
+        "greeting": "Szia",
+        "language": "Hungarian",
+        "meaning": "Hi / bye",
+        "usage_note": "Informal, addressed to one person.",
+        "country_code": "HU",
+        "city": "Budapest",
+        "airport_code": "BUD"
+      },
+      "message": "🇭🇺 PASSPORT PINGS — #21\nSzia!\n\nLanguage: Hungarian\nMeaning: Hi / bye\nUsage: Informal, addressed to one person.\nFeatured destination: Budapest (BUD)\nFeatured country: HU"
     }
   ]
 }
