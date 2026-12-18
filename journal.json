@@ -294,6 +294,20 @@
         "airport_code": "BUD"
       },
       "message": "🇭🇺 PASSPORT PINGS — #21\nSzia!\n\nLanguage: Hungarian\nMeaning: Hi / bye\nUsage: Informal, addressed to one person.\nFeatured destination: Budapest (BUD)\nFeatured country: HU"
+    },
+    {
+      "date": "2026-12-18",
+      "turn": 21,
+      "entry": {
+        "greeting": "Geia sou",
+        "language": "Greek (romanized)",
+        "meaning": "Hello / goodbye",
+        "usage_note": "Informal singular; romanization conventions vary.",
+        "country_code": "GR",
+        "city": "Athens",
+        "airport_code": "ATH"
+      },
+      "message": "🇬🇷 PASSPORT PINGS — #22\nGeia sou!\n\nLanguage: Greek (romanized)\nMeaning: Hello / goodbye\nUsage: Informal singular; romanization conventions vary.\nFeatured destination: Athens (ATH)\nFeatured country: GR"
     }
   ]
 }

@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2026-12-18
+
+<pre>🇬🇷 PASSPORT PINGS — #22
+Geia sou!
+
+Language: Greek (romanized)
+Meaning: Hello / goodbye
+Usage: Informal singular; romanization conventions vary.
+Featured destination: Athens (ATH)
+Featured country: GR</pre>
+
 ## 2026-12-16
 
 <pre>🇭🇺 PASSPORT PINGS — #21
