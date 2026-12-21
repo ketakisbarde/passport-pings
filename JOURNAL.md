@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2026-12-21
+
+<pre>🇹🇷 PASSPORT PINGS — #23
+Merhaba!
+
+Language: Turkish
+Meaning: Hello
+Usage: A greeting; formality depends on the language and situation.
+Featured destination: Istanbul (IST)
+Featured country: TR</pre>
+
 ## 2026-12-18
 
 <pre>🇬🇷 PASSPORT PINGS — #22

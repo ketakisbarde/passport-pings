@@ -308,6 +308,20 @@
         "airport_code": "ATH"
       },
       "message": "🇬🇷 PASSPORT PINGS — #22\nGeia sou!\n\nLanguage: Greek (romanized)\nMeaning: Hello / goodbye\nUsage: Informal singular; romanization conventions vary.\nFeatured destination: Athens (ATH)\nFeatured country: GR"
+    },
+    {
+      "date": "2026-12-21",
+      "turn": 22,
+      "entry": {
+        "greeting": "Merhaba",
+        "language": "Turkish",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "TR",
+        "city": "Istanbul",
+        "airport_code": "IST"
+      },
+      "message": "🇹🇷 PASSPORT PINGS — #23\nMerhaba!\n\nLanguage: Turkish\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Istanbul (IST)\nFeatured country: TR"
     }
   ]
 }
