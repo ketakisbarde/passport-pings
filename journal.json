@@ -336,6 +336,20 @@
         "airport_code": "TLL"
       },
       "message": "🇪🇪 PASSPORT PINGS — #24\nTere!\n\nLanguage: Estonian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Tallinn (TLL)\nFeatured country: EE"
+    },
+    {
+      "date": "2026-12-25",
+      "turn": 24,
+      "entry": {
+        "greeting": "Sveiki",
+        "language": "Latvian",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "LV",
+        "city": "Riga",
+        "airport_code": "RIX"
+      },
+      "message": "🇱🇻 PASSPORT PINGS — #25\nSveiki!\n\nLanguage: Latvian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Riga (RIX)\nFeatured country: LV"
     }
   ]
 }
