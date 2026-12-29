@@ -350,6 +350,20 @@
         "airport_code": "RIX"
       },
       "message": "🇱🇻 PASSPORT PINGS — #25\nSveiki!\n\nLanguage: Latvian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Riga (RIX)\nFeatured country: LV"
+    },
+    {
+      "date": "2026-12-28",
+      "turn": 25,
+      "entry": {
+        "greeting": "Labas",
+        "language": "Lithuanian",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "LT",
+        "city": "Vilnius",
+        "airport_code": "VNO"
+      },
+      "message": "🇱🇹 PASSPORT PINGS — #26\nLabas!\n\nLanguage: Lithuanian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Vilnius (VNO)\nFeatured country: LT"
     }
   ]
 }

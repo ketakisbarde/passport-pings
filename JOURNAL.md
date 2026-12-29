@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2026-12-28
+
+<pre>🇱🇹 PASSPORT PINGS — #26
+Labas!
+
+Language: Lithuanian
+Meaning: Hello
+Usage: A greeting; formality depends on the language and situation.
+Featured destination: Vilnius (VNO)
+Featured country: LT</pre>
+
 ## 2026-12-25
 
 <pre>🇱🇻 PASSPORT PINGS — #25
