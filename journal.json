@@ -364,6 +364,20 @@
         "airport_code": "VNO"
       },
       "message": "🇱🇹 PASSPORT PINGS — #26\nLabas!\n\nLanguage: Lithuanian\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Vilnius (VNO)\nFeatured country: LT"
+    },
+    {
+      "date": "2026-12-30",
+      "turn": 26,
+      "entry": {
+        "greeting": "Dia dhuit",
+        "language": "Irish",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "IE",
+        "city": "Dublin",
+        "airport_code": "DUB"
+      },
+      "message": "🇮🇪 PASSPORT PINGS — #27\nDia dhuit!\n\nLanguage: Irish\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Dublin (DUB)\nFeatured country: IE"
     }
   ]
 }
