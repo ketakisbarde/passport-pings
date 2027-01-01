@@ -378,6 +378,20 @@
         "airport_code": "DUB"
       },
       "message": "🇮🇪 PASSPORT PINGS — #27\nDia dhuit!\n\nLanguage: Irish\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Dublin (DUB)\nFeatured country: IE"
+    },
+    {
+      "date": "2027-01-01",
+      "turn": 27,
+      "entry": {
+        "greeting": "Helo",
+        "language": "Welsh",
+        "meaning": "Hello",
+        "usage_note": "A greeting; formality depends on the language and situation.",
+        "country_code": "GB",
+        "city": "Cardiff",
+        "airport_code": "CWL"
+      },
+      "message": "🇬🇧 PASSPORT PINGS — #28\nHelo!\n\nLanguage: Welsh\nMeaning: Hello\nUsage: A greeting; formality depends on the language and situation.\nFeatured destination: Cardiff (CWL)\nFeatured country: GB"
     }
   ]
 }

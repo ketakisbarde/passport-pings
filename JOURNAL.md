@@ -3,6 +3,17 @@
 These entries and their commits are automated language-learning activity.
 The greeting dataset is a draft, not a verified phrasebook.
 
+## 2027-01-01
+
+<pre>🇬🇧 PASSPORT PINGS — #28
+Helo!
+
+Language: Welsh
+Meaning: Hello
+Usage: A greeting; formality depends on the language and situation.
+Featured destination: Cardiff (CWL)
+Featured country: GB</pre>
+
 ## 2026-12-30
 
 <pre>🇮🇪 PASSPORT PINGS — #27
